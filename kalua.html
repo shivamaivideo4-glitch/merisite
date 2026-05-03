@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+     <title>Mera Pehla Page</title>
+</head>
+<body style="background-color: powderblue; text-align: center;">
+     
+     <h1>Abhi toh shuruat hai!</h1>
+     <p><b>Main khud se code likhna seekh raha hoon.</b></p>
+
+<h2>Score: <span id="points">0</span></h2>
+
+      <button onclick="badhao()">Mujhe dabao</button>
+      <br><br>
+<img src="not mine credits to owner.jpg" width="200">
+<script>
+     let score = 0;
+     function badhao() {
+         score = score +1;
+         document.getElementById("points").innerHTML = score;
+
+         if(score == 10) {
+              alert("O Teri ! Ben me lund!! 10 points ho gaye");
+         }
+    }
+ </script>  
+
+</body>
+</html>
